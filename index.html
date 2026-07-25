@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> T-Shirt Simple | Moda Minimalista</title>
+    
+    <!-- Fonte Inter do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Ícones do FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Nosso arquivo de estilos -->
+    <link rel="stylesheet" href="CSS/indexCss.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGAÇÃO -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <strong>T-Shirt </strong> Simple
+            </a>
+
+            <!-- Links de Categoria -->
+            <nav class="nav-links">
+                <a href="#">Masculino</a>
+                <a href="#">Feminino</a>
+                <a href="#">Calçados</a>
+                <a href="#">Nossa História</a>
+            </nav>
+
+            <!-- Ações (Login e Carrinho) -->
+            <div class="nav-actions">
+                <button class="btn-icon" title="Login / Cadastro">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Entrar</span>
+                </button>
+                <button class="btn-icon cart-btn" title="Carrinho">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+
+            <!-- ÁREA PRINCIPAL -->
+    <main class="main-content">
+        
+        <!-- Banner de Sugestões / Combos -->
+        <section class="hero-banner">
+            <div class="hero-text">
+                <h2>Combo Essencial</h2>
+                <p>Leve 3 camisetas de algodão egípcio com 20% de desconto.</p>
+                <button class="btn-primary">Ver Combos</button>
+            </div>
+        </section>
+
+        <!-- Container do Catálogo (Filtros + Vitrine) -->
+        <div class="catalog-container">
+            
+            <!-- Barra de Filtros -->
+            <aside class="sidebar-filters">
+                <h3>Filtros</h3>
+                
+                <div class="filter-group">
+                    <h4>Categoria</h4>
+                    <label><input type="checkbox"> Moda Masculina</label>
+                    <label><input type="checkbox"> Moda Feminina</label>
+                    <label><input type="checkbox"> Calçados</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Tamanho</h4>
+                    <div class="size-options">
+                        <button class="size-btn">P</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn">G</button>
+                        <button class="size-btn">GG</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Vitrine de Produtos -->
+            <section class="products-grid">
+                
+                <!-- Produto 1 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=80" alt="Camiseta Masculina Branca" class="product-img">
+                    <div class="product-info">
+                        <span class="category">Moda Masculina</span>
+                        <h3 class="product-title">Camiseta Classic Branca</h3>
+                        <p class="product-price">R$ 89,90</p>
+                        <button class="btn-add-cart">
+                            <i class="fa-solid fa-cart-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=500&q=80" alt="Camiseta Feminina Cinza" class="product-img">
+                    <div class="product-info">
+                        <span class="category">Moda Feminina</span>
+                        <h3 class="product-title">T-Shirt Minimal Cinza</h3>
+                        <p class="product-price">R$ 79,90</p>
+                        <button class="btn-add-cart">
+                            <i class="fa-solid fa-cart-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=500&q=80" alt="Tênis Casual Branco" class="product-img">
+                    <div class="product-info">
+                        <span class="category">Calçados</span>
+                        <h3 class="product-title">Sneaker Urbano Branco</h3>
+                        <p class="product-price">R$ 259,90</p>
+                        <button class="btn-add-cart">
+                            <i class="fa-solid fa-cart-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+        <script src="JS/indexJs.js"></script>
+    </header>
+
+    <!-- OVERLAY DO CARRINHO LATERAL -->
+    <div class="cart-overlay" id="cartOverlay">
+        <aside class="cart-sidebar">
+            <!-- Cabeçalho do carrinho -->
+            <div class="cart-header">
+                <h2>Seu Carrinho</h2>
+                <button class="close-cart" id="closeCartBtn">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <!-- Lista de itens -->
+            <div class="cart-items" id="cartItemsContainer">
+                <!-- Os itens serão injetados aqui pelo JavaScript -->
+            </div>
+            
+            <!-- Rodapé com Total e Botão de Compra -->
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <strong id="cartTotalValue">R$ 0,00</strong>
+                </div>
+                <button class="btn-primary btn-checkout">Finalizar Compra</button>
+            </div>
+        </aside>
+    </div>
+
+
+
+
+    <!-- O resto do site entrará aqui depois -->
+
+</body>
+</html>
